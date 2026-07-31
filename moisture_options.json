@@ -1,18 +1,9 @@
-[
-  {
-    "id": "Dry",
-    "displayTitle": "Dry"
-  },
-  {
-    "id": "Moist",
-    "displayTitle": "Moist"
-  },
-  {
-    "id": "Wet",
-    "displayTitle": "Wet"
-  },
-  {
-    "id": "New Option",
-    "displayTitle": "New Option"
-  }
-]
+{
+	"version": 1,
+	"version_date": "2026-07-31",
+	"values": [
+		"Dry",
+		"Moist",
+		"Wet"
+	]
+}
