@@ -1,9 +1,10 @@
 {
-	"version": 1,
+	"version": 2,
 	"version_date": "2026-07-31",
 	"values": [
 		"Dry",
 		"Moist",
-		"Wet"
+		"Wet",
+		"Saturated"
 	]
 }
