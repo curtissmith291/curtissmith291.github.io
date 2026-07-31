@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Dry",
+    "displayTitle": "Dry"
+  },
+  {
+    "id": "Moist",
+    "displayTitle": "Moist"
+  },
+  {
+    "id": "Wet",
+    "displayTitle": "Wet"
+  },
+  {
+    "id": "New Option",
+    "displayTitle": "New Option"
+  }
+]
